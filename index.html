@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Treningowe Forma</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <button class="burger"><span class="material-symbols-outlined">menu</span></button>
+        <ul class="nav-links">
+            <li><a href="#o-nas">O nas</a></li>
+            <li><a href="#oferta">Oferta</a></li>
+            <li><a href="#grafik">Grafik</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <div class="hero-bg"></div>
+        <div class="hero-text">
+            <h1>Studio Treningowe Forma</h1>
+            <p>Nowoczesne studio treningowe z indywidualnym podejściem</p>
+            <a href="#formularz" class="btn">Umów konsultację</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="o-nas">
+            <h2>O nas</h2>
+            <p>Pomagamy budować zdrowe nawyki, poprawiać kondycję i osiągać cele treningowe.</p>
+        </section>
+
+        <section id="stats">
+            <div class="stat">
+                <h3>250+</h3>
+                <p>Klientów</p>
+            </div>
+            <div class="stat">
+                <h3>5 lat</h3>
+                <p>Doświadczenia</p>
+            </div>
+            <div class="stat">
+                <h3>20+</h3>
+                <p>Zajęć tygodniowo</p>
+            </div>
+        </section>
+
+        <section id="oferta">
+            <h2>Oferta</h2>
+            <div class="card-container">
+                <div class="card"><span class="material-symbols-outlined">fitness_center</span>
+                    <h3>Trening personalny</h3>
+                    <p>Plan dopasowany do Ciebie.</p>
+                </div>
+                <div class="card"><span class="material-symbols-outlined">group</span>
+                    <h3>Zajęcia grupowe</h3>
+                    <p>Motywacja i energia zespołu.</p>
+                </div>
+                <div class="card"><span class="material-symbols-outlined">nutrition</span>
+                    <h3>Dieta</h3>
+                    <p>Wsparcie żywieniowe.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="grafik">
+            <h2>Grafik</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Dzień</th>
+                        <th>Zajęcia</th>
+                        <th>Godzina</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Dzień">Poniedziałek</td>
+                        <td data-label="Zajęcia">Trening obwodowy</td>
+                        <td data-label="Godzina">18:00</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Dzień">Środa</td>
+                        <td data-label="Zajęcia">Zdrowy kręgosłup</td>
+                        <td data-label="Godzina">17:00</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Dzień">Piątek</td>
+                        <td data-label="Zajęcia">Kalistenika</td>
+                        <td data-label="Godzina">19:00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="galeria">
+            <h2>Galeria</h2>
+            <div class="gallery">
+                <img src="./img/galeria/12019-weights-79587_1920.jpg" alt="">
+                <img src="./img/galeria/energiefitness-workout-6783020_1920.jpg" alt="">
+                <img src="./img/galeria/irinakeinanen-control-2721901_1920.jpg" alt="">
+                <img src="./img/galeria/jumnetx-dancers-9797825_1920.png" alt="">
+                <img src="./img/galeria/scottwebb-training-828726_1920.jpg" alt="">
+                <img src="./img/galeria/trainmoment-fitness-9180669_1920.jpg" alt="">
+            </div>
+        </section>
+
+        <section id="formularz">
+            <h2>Napisz do nas</h2>
+            <form>
+                <input type="text" placeholder="Imię">
+                <input type="email" placeholder="Email">
+                <textarea rows="5" placeholder="Wiadomość"></textarea>
+                <button type="submit">Wyślij</button>
+            </form>
+        </section>
+
+        <section id="kontakt">
+            <h2>Kontakt</h2>
+            <p>ul. Sportowa 10, Warszawa</p>
+            <p>kontakt@studioforma.pl</p>
+        </section>
+
+    </main>
+
+    <footer>© 2026 Studio Treningowe Forma</footer>
+    <script src="main.js"></script>
+</body>
+
+</html>
